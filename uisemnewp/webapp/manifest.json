@@ -1,0 +1,126 @@
+{
+    "_version": "1.65.0",
+    "sap.app": {
+        "id": "nsnew.uisemnewp",
+        "type": "application",
+        "i18n": "i18n/i18n.properties",
+        "applicationVersion": {
+            "version": "0.0.1"
+        },
+        "title": "{{appTitle}}",
+        "description": "{{appDescription}}",
+        "resources": "resources.json",
+        "sourceTemplate": {
+            "id": "@sap/generator-fiori:basic",
+            "version": "1.16.4",
+            "toolsId": "5c9ab9d4-abe0-42b5-bc5f-228740579a46"
+        }
+    },
+    "sap.ui": {
+        "technology": "UI5",
+        "icons": {
+            "icon": "",
+            "favIcon": "",
+            "phone": "",
+            "phone@2": "",
+            "tablet": "",
+            "tablet@2": ""
+        },
+        "deviceTypes": {
+            "desktop": true,
+            "tablet": true,
+            "phone": true
+        }
+    },
+    "sap.ui5": {
+        "flexEnabled": true,
+        "dependencies": {
+            "minUI5Version": "1.133.0",
+            "libs": {
+                "sap.m": {},
+                "sap.ui.core": {}
+            }
+        },
+        "contentDensities": {
+            "compact": true,
+            "cozy": true
+        },
+        "models": {
+            "i18n": {
+                "type": "sap.ui.model.resource.ResourceModel",
+                "settings": {
+                    "bundleName": "nsnew.uisemnewp.i18n.i18n"
+                }
+            }
+        },
+        "resources": {
+            "css": [
+                {
+                    "uri": "css/style.css"
+                }
+            ]
+        },
+        "routing": {
+            "config": {
+                "routerClass": "sap.m.routing.Router",
+                "controlAggregation": "pages",
+                "controlId": "app",
+                "transition": "slide",
+                "type": "View",
+                "viewType": "XML",
+                "path": "nsnew.uisemnewp.view",
+                "async": true,
+                "viewPath": "nsnew.uisemnewp.view"
+            },
+            "routes": [
+                {
+                    "name": "vMain",
+                    "pattern": "vMain",
+                    "titleTarget": "vMain",
+                    "target": "vMain"
+                },
+                {
+                    "name": "Vista_Reporte_Horas",
+                    "pattern": "Vista_Reporte_Horas",
+                    "titleTarget": "Vista_Reporte_Horas",
+                    "target": "Vista_Reporte_Horas"
+                },
+                {
+                    "name": "Vista_Time_Report",
+                    "pattern": "Vista_Time_Report",
+                    "titleTarget": "Vista_Time_Report",
+                    "target": "Vista_Time_Report"
+                }
+            ],
+            "targets": {
+                "vMain": {
+                    "viewType": "XML",
+                    "transition": "slide",
+                    "clearControlAggregation": false,
+                    "viewId": "vMain",
+                    "viewName": "vMain"
+                },
+                "Vista_Reporte_Horas": {
+                    "viewType": "XML",
+                    "transition": "slide",
+                    "clearControlAggregation": false,
+                    "viewId": "Vista_Reporte_Horas",
+                    "viewName": "Vista_Reporte_Horas"
+                },
+                "Vista_Time_Report": {
+                    "viewType": "XML",
+                    "transition": "slide",
+                    "clearControlAggregation": false,
+                    "viewId": "Vista_Time_Report",
+                    "viewName": "Vista_Time_Report"
+                }
+            }
+        },
+        "rootView": {
+            "viewName": "nsnew.uisemnewp.view.vMain",
+            "type": "XML",
+            "async": true,
+            "id": "App"
+        }
+    }
+}
